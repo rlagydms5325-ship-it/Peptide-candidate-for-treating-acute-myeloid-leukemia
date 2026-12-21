@@ -1,0 +1,87 @@
+
+[{
+ "name": "fold_brd4_bd1_h4k5ack8ac_3uvw_template_hit_0_chains_b.cif",
+ "queryIndices": [
+  6,
+  2,
+  7,
+  4,
+  3,
+  5,
+  1,
+  10,
+  9,
+  8,
+  0
+ ],
+ "templateIndices": [
+  6,
+  2,
+  7,
+  4,
+  3,
+  5,
+  1,
+  10,
+  9,
+  8,
+  0
+ ]
+}
+,{
+ "name": "fold_brd4_bd1_h4k5ack8ac_3uvw_template_hit_1_chains_b.cif",
+ "queryIndices": [
+  6,
+  2,
+  7,
+  4,
+  3,
+  5,
+  1,
+  9,
+  8,
+  0
+ ],
+ "templateIndices": [
+  6,
+  2,
+  7,
+  4,
+  3,
+  5,
+  1,
+  9,
+  8,
+  0
+ ]
+}
+,{
+ "name": "fold_brd4_bd1_h4k5ack8ac_3uvw_template_hit_2_chains_b.cif",
+ "queryIndices": [
+  6,
+  2,
+  7,
+  4,
+  3,
+  5,
+  1,
+  9,
+  10,
+  8,
+  0
+ ],
+ "templateIndices": [
+  6,
+  2,
+  7,
+  4,
+  3,
+  5,
+  1,
+  9,
+  10,
+  8,
+  0
+ ]
+}
+]
