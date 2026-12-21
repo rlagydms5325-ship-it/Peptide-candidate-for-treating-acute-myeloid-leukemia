@@ -1,0 +1,110 @@
+>query
+DATAEGDALLRAAATALLRGDKETARANVAEMEAKGLTPSAQAYRDLARAAKIAGEDALAAEFQAKADALA
+>tr|A0A6H5KWX4|A0A6H5KWX4_9PHAE/281-321 [subseq from] PROP1-like PPR domain-containing protein OS=Ectocarpus sp. CCAP 1310/34 OX=867726 GN=ESUBFT_689_5 PE=4 SV=1
+---------------ACSRgGQWETALALLNEMNTVGLTPNVVSYASAIGACSKGG----------------
+>tr|A0A6H5KWX4|A0A6H5KWX4_9PHAE/735-767 [subseq from] PROP1-like PPR domain-containing protein OS=Ectocarpus sp. CCAP 1310/34 OX=867726 GN=ESUBFT_689_5 PE=4 SV=1
+--------------DACSRGgQWETALALLKEMAAVGLTPNVVSYAL-------------------------
+>tr|A0A7S2AER0|A0A7S2AER0_9DINO/164-201 [subseq from] PROP1-like PPR domain-containing protein OS=Alexandrium andersonii OX=327968 GN=AAND1436_LOCUS2282 PE=4 SV=1
+----------------------------IEQMEARGMKKNLEAYNNVLRACDTAGDTATAEEWFGK-----
+>tr|A0A7S2AER0|A0A7S2AER0_9DINO/713-758 [subseq from] PROP1-like PPR domain-containing protein OS=Alexandrium andersonii OX=327968 GN=AAND1436_LOCUS2282 PE=4 SV=1
+----------------ARQGDVEAAETLIGKMSAAGVAPGREAYLSLLDACATAGDAAGA-EK--------
+>tr|A0A7S2AER0|A0A7S2AER0_9DINO/1332-1371 [subseq from] PROP1-like PPR domain-containing protein OS=Alexandrium andersonii OX=327968 GN=AAND1436_LOCUS2282 PE=4 SV=1
+--------LLRAVASS-VRPDRELAEEMLREMHLRGFTPGQQPFRDLVA----------------------
+>tr|A0A6H5JCF4|A0A6H5JCF4_9PHAE/605-644 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus sp. CCAP 1310/34 OX=867726 GN=ESUBFT_122_23 PE=4 SV=1
+-----------------KRGRWEEALDLLREMPAEGLTPDVISYTSAIRACNAEGEW--------------
+>tr|D8LG06|D8LG06_ECTSI/268-300 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0155_0034 PE=4 SV=1
+-----------------------EALSVLTEMSAKGLTPETISYNMAIRACGRSGR---------------
+>tr|D8LG06|D8LG06_ECTSI/647-685 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0155_0034 PE=4 SV=1
+-----------------KRGRWEEALDLLREMPAEGLTPDVISYTSAIRACNAEGE---------------
+>tr|A0A8T0HY16|A0A8T0HY16_CERPU/297-333 [subseq from] RRM domain-containing protein OS=Ceratodon purpureus OX=3225 GN=KC19_5G010600 PE=4 SV=1
+------------------RGDKHSARAAFESMRAAGIDPNVHAYTNLVHAYAVAR----------------
+>tr|D8LIJ9|D8LIJ9_ECTSI/345-376 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0022_0153 PE=4 SV=1
+------------------GGQWETALALLKEMAAVGLTPSVVGYNSAIDA---------------------
+>tr|A0A6P9EL87|A0A6P9EL87_JUGRE/292-336 [subseq from] Pentatricopeptide repeat-containing protein At2g02150 OS=Juglans regia OX=51240 GN=LOC108993536 PE=4 SV=1
+------------------GGDLEAARSLFEKMKQTGLMPDVFTYTSLIDGSEKAGKRKLSRKF--------
+>tr|A0A6P9EL87|A0A6P9EL87_JUGRE/362-406 [subseq from] Pentatricopeptide repeat-containing protein At2g02150 OS=Juglans regia OX=51240 GN=LOC108993536 PE=4 SV=1
+------------------GGDLEAARSLFEKMKQTGLRPDVFTYNSLINGYEKAGKRELSRKF--------
+>tr|A0A6P9EL87|A0A6P9EL87_JUGRE/432-476 [subseq from] Pentatricopeptide repeat-containing protein At2g02150 OS=Juglans regia OX=51240 GN=LOC108993536 PE=4 SV=1
+------------------GGDLEVARSLFEKMKQTGLMPDVVTYNSLIDGYEKAGKRELSGKF--------
+>tr|A0AAE0F8P3|A0AAE0F8P3_9CHLO/277-323 [subseq from] Uncharacterized protein OS=Cymbomonas tetramitiformis OX=36881 GN=CYMTET_35765 PE=4 SV=1
+-------------------GQWEQAEALLREMSAAGVVPEVTSYSVLAGAAAKRREWELAEQWLRR-----
+>tr|A0AAE0F8P3|A0AAE0F8P3_9CHLO/487-518 [subseq from] Uncharacterized protein OS=Cymbomonas tetramitiformis OX=36881 GN=CYMTET_35765 PE=4 SV=1
+-----------------KRGDTESAEAILEQMLASGLTPDVVTYSSLIN----------------------
+>tr|A0A0L0FJ04|A0A0L0FJ04_9EUKA/1073-1115 [subseq from] PROP1-like PPR domain-containing protein OS=Sphaeroforma arctica JP610 OX=667725 GN=SARC_10761 PE=4 SV=1
+-----------------KKGASHTAQELLAEMKVKGVDPTVQGYTSAVLACERAGEWQAA-----------
+>tr|A0A7S4Q303|A0A7S4Q303_9DINO/37-72 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Alexandrium monilatum OX=311494 GN=AMON00008_LOCUS10288 PE=4 SV=1
+--------------VAAKSGEKSRAERLLAEIELAGLKPDTISYNSVIHA---------------------
+>tr|A0A7S4Q303|A0A7S4Q303_9DINO/75-118 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Alexandrium monilatum OX=311494 GN=AMON00008_LOCUS10288 PE=4 SV=1
+-----------------KQGDTESARRWLGKMRERGVNPNAISYNILMDAC-VKADDAEGAE---------
+>tr|A0A7S4Q303|A0A7S4Q303_9DINO/180-218 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Alexandrium monilatum OX=311494 GN=AMON00008_LOCUS10288 PE=4 SV=1
+-----------------RRGDAEGAERWVLEMEARGLPARVTTYTAVVDACAKSGD---------------
+>tr|A0A7S4Q303|A0A7S4Q303_9DINO/321-356 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Alexandrium monilatum OX=311494 GN=AMON00008_LOCUS10288 PE=4 SV=1
+------------------VGDAERAKQVFTQMQAHGIQPNVVSYASLARPYAHR-----------------
+>tr|A0A812RCF7|A0A812RCF7_9DINO/221-262 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Symbiodinium sp. CCMP2456 OX=1519616 GN=SLIN2456_LOCUS14032 PE=4 SV=1
+-------------------GDVRNAERFFAEMEAANLCPTTQSFSALINACAKSGETERAA----------
+>tr|A0A812RCF7|A0A812RCF7_9DINO/358-400 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Symbiodinium sp. CCMP2456 OX=1519616 GN=SLIN2456_LOCUS14032 PE=4 SV=1
+----------------ATRGDVESAEVWFRRMGEAGLVPDTQSYNNVLAAR----ADARCAET--------
+>tr|A0A812RCF7|A0A812RCF7_9DINO/606-650 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Symbiodinium sp. CCMP2456 OX=1519616 GN=SLIN2456_LOCUS14032 PE=4 SV=1
+-----------------KAGDVELAESLVAEMQMRRFEPDQFAFSGLASACAKHGDSSRARE---------
+>tr|A0AAE0KSP7|A0AAE0KSP7_9CHLO/743-775 [subseq from] CSD domain-containing protein OS=Cymbomonas tetramitiformis OX=36881 GN=CYMTET_31701 PE=3 SV=1
+-----------------LKGRWQDAEQLMREMQAQGVDPDASSYSALASA---------------------
+>tr|A0AAE0KSP7|A0AAE0KSP7_9CHLO/771-815 [subseq from] CSD domain-containing protein OS=Cymbomonas tetramitiformis OX=36881 GN=CYMTET_31701 PE=3 SV=1
+-----------ALASALVKDRRwERVERSVQEMRAAGLQPSVAMYNAMLKAHAERG----------------
+>tr|A0A2K1J6J6|A0A2K1J6J6_PHYPA/304-339 [subseq from] RRM domain-containing protein OS=Physcomitrium patens OX=3218 GN=LOC112293697 PE=4 SV=1
+------------------RGDKHSARAAFESMRAAGIEPNVHSYTNLIHAYAVA-----------------
+>tr|A0A2K1J6J6|A0A2K1J6J6_PHYPA/341-369 [subseq from] RRM domain-containing protein OS=Physcomitrium patens OX=3218 GN=LOC112293697 PE=4 SV=1
+--------------------DLRGAIACVEEMEAEGVSPNAATYSVIIS----------------------
+>tr|A0A2K1KJ48|A0A2K1KJ48_PHYPA/279-313 [subseq from] RRM domain-containing protein OS=Physcomitrium patens OX=3218 GN=LOC112282570 PE=4 SV=1
+------------------RGDKRGARVTFEKMRAAGIDSSVHAYNNLIRAYIM------------------
+>tr|A0A7I4E201|A0A7I4E201_PHYPA/279-313 [subseq from] RRM domain-containing protein OS=Physcomitrium patens OX=3218 GN=LOC112282570 PE=3 SV=1
+------------------RGDKRGARVTFEKMRAAGIDSSVHAYNNLIRAYIM------------------
+>tr|A0A7S4LFW1|A0A7S4LFW1_9EUGL/336-391 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Eutreptiella gymnastica OX=73025 GN=EGYM00163_LOCUS37694 PE=4 SV=1
+-------ALIHAAAVA---RDLPAAMGMFEDMQLEGIKPNPHTYSSLIKATESEGQWRTALELHAQ-----
+>tr|U5D191|U5D191_AMBTC/316-354 [subseq from] RRM domain-containing protein OS=Amborella trichopoda OX=13333 GN=AMTR_s00030p00239430 PE=3 SV=1
+-----------------KRGDKHHARATFESMRARGIEPSSYVYTNLVHAYAVAKD---------------
+>tr|U5D191|U5D191_AMBTC/634-679 [subseq from] RRM domain-containing protein OS=Amborella trichopoda OX=13333 GN=AMTR_s00030p00239430 PE=3 SV=1
+--------------------QMEKAVAMIDEMSLAGLTPNEHTYTTIMQGYASLGETRKAFEYFTK-----
+>tr|U5D191|U5D191_AMBTC/772-803 [subseq from] RRM domain-containing protein OS=Amborella trichopoda OX=13333 GN=AMTR_s00030p00239430 PE=3 SV=1
+------------------AGDMQRAVQTVKEMEAVGVKPNIKTYTTLING---------------------
+>tr|A0A7N0UWU1|A0A7N0UWU1_KALFE/496-529 [subseq from] Pentatricopeptide repeat-containing protein OS=Kalanchoe fedtschenkoi OX=63787 PE=3 SV=1
+----------------LKCGDWEEAKRLVCEMKSKGISPDVATYSTMIHG---------------------
+>tr|A0A7S1LSP3|A0A7S1LSP3_ALECA/10-70 [subseq from] PROP1-like PPR domain-containing protein OS=Alexandrium catenella OX=2925 GN=ACAT0790_LOCUS13140 PE=4 SV=1
+-ATAYG-ALCRSYANAgNVKGTI----ECFQRMEAKRLSPGLEGCNNVLRACDTAGDVAVAEEWFEK-----
+>tr|A0A7S1LSP3|A0A7S1LSP3_ALECA/584-626 [subseq from] PROP1-like PPR domain-containing protein OS=Alexandrium catenella OX=2925 GN=ACAT0790_LOCUS13140 PE=4 SV=1
+------------------QGDVKAAEALVAKMSAARVAPGREAYASMLDCCATAGNTKAAE----------
+>tr|A0A8B9AIF7|A0A8B9AIF7_PHODC/383-414 [subseq from] Pentatricopeptide repeat-containing protein At2g15630, mitochondrial OS=Phoenix dactylifera OX=42345 GN=LOC103712901 PE=3 SV=1
+----------------FMEGRNEEANALIKEMEAKGMAPDAITYNILI-----------------------
+>tr|A0ABD3H6X7|A0ABD3H6X7_9MARC/262-300 [subseq from] Uncharacterized protein OS=Riccia sorocarpa OX=122646 GN=R1sor_003166 PE=4 SV=1
+-----------------QRGDKHNARSAFERMRAARIPPSVHAYTSLVHAYALASD---------------
+>tr|A0A507FAQ9|A0A507FAQ9_9FUNG/875-917 [subseq from] PROP1-like PPR domain-containing protein OS=Spizellomyces sp. 'palustris' OX=117820 GN=SpCBS45565_g00554 PE=4 SV=1
+-------------STSARAGDAALVHSFLVQMEQQGFTPDSSTYETLWQGYAVAGN---------------
+>tr|A0A1Q9EX46|A0A1Q9EX46_SYMMI/249-291 [subseq from] Pentatricopeptide repeat-containing protein, mitochondrial OS=Symbiodinium microadriaticum OX=2951 GN=AK812_SmicGene4127 PE=4 SV=1
+-------------------GDVRNAERFFAEMEAANLQPTKQSFSALINACAKSGETERAAT---------
+>tr|A0AAE0H080|A0AAE0H080_9CHLO/810-851 [subseq from] Pentatricopeptide repeat-containing protein OS=Cymbomonas tetramitiformis OX=36881 GN=CYMTET_5885 PE=4 SV=1
+-------------------GQLELAEALMDEMQRADVMPSAATYTALINASRRSGEPESAM----------
+>tr|A0AAE0H080|A0AAE0H080_9CHLO/843-881 [subseq from] Pentatricopeptide repeat-containing protein OS=Cymbomonas tetramitiformis OX=36881 GN=CYMTET_5885 PE=4 SV=1
+-----------------RSGEPESAMAWLEKMRAAGITPDVFTYTSCIGACGRAGQ---------------
+>tr|A0A813LM13|A0A813LM13_POLGL/419-452 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Polarella glacialis OX=89957 GN=PGLA2088_LOCUS46226 PE=4 SV=1
+-----------------ARGESQKARALIAELRAEGLTPDCVSFNCLISAA--------------------
+>tr|A0A813LM13|A0A813LM13_POLGL/666-701 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Polarella glacialis OX=89957 GN=PGLA2088_LOCUS46226 PE=4 SV=1
+-----------------RAGDADAARALLEEMQKEGIQPNTITYSSLVKAYCV------------------
+>tr|A0A7I8K9D1|A0A7I8K9D1_SPIIN/337-374 [subseq from] Uncharacterized protein OS=Spirodela intermedia OX=51605 GN=SI8410_04004982 PE=4 SV=1
+-------------------GRPAAAKQLVAEMEATGISPDGYTYSILFSGGLAAGDS--------------
+>tr|A0A7I4DP77|A0A7I4DP77_PHYPA/279-312 [subseq from] RRM domain-containing protein OS=Physcomitrium patens OX=3218 GN=LOC112282570 PE=4 SV=1
+------------------RGDKRGARVTFEKMRAAGIDSSVHAYNNSLIRAY-------------------
+>tr|A0A397YJS8|A0A397YJS8_BRACM/42-71 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Brassica campestris OX=3711 GN=BRARA_G00493 PE=3 SV=1
+-----------------LRGRIEGARMVIKEMKSKGFKPDLQTYNPI------------------------
+>tr|A0A397YJS8|A0A397YJS8_BRACM/110-142 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Brassica campestris OX=3711 GN=BRARA_G00493 PE=3 SV=1
+------------------KGDLETAFAYRDEMMKKGFAPTFYTYNTLIHGL--------------------
+>tr|A0A9R1P967|A0A9R1P967_TRITD/7-45 [subseq from] PROP1-like PPR domain-containing protein OS=Triticum turgidum subsp. durum OX=4567 GN=TRITD_2Av1G290060 PE=3 SV=1
+-----------------KRGDKHHARATFENMRARGIEPNAFVFTSLVHAYAVARD---------------
+>tr|W1NYG7|W1NYG7_AMBTC/118-160 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Amborella trichopoda OX=13333 GN=AMTR_s00106p00049030 PE=3 SV=1
+--------------------EIEKAKEILSEMETKGCAPNAITYNTLILGLCKAGSLSEAFEL--------
+>tr|W1NYG7|W1NYG7_AMBTC/502-538 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Amborella trichopoda OX=13333 GN=AMTR_s00106p00049030 PE=3 SV=1
+-------------------GKMEEAFGVLSEMHSKGLTPNVYTYTALISGFCKMGE---------------
+>tr|A0A7S4D689|A0A7S4D689_HETAK/296-345 [subseq from] PROP1-like PPR domain-containing protein OS=Heterosigma akashiwo OX=2829 GN=HAKA00212_LOCUS9859 PE=4 SV=1
+-------------------GDAARCQQCYDQMVAAGVEPNAQIFCTLMLGYANAGETALMEEWFGKMQA--
+>tr|A0A3B6DRX7|A0A3B6DRX7_WHEAT/7-45 [subseq from] PROP1-like PPR domain-containing protein OS=Triticum aestivum OX=4565 PE=3 SV=1
+-----------------KRGDKHHARATFENMRARGIEPNAFVFTSLVHAYAVARD---------------
+>tr|A0A9R1RV38|A0A9R1RV38_TRITD/7-45 [subseq from] PROP1-like PPR domain-containing protein OS=Triticum turgidum subsp. durum OX=4567 GN=TRITD_2Bv1G259460 PE=3 SV=1
+-----------------KRGDKHHARATFENMRARGIEPNAFVFTSLVHAYAVARD---------------

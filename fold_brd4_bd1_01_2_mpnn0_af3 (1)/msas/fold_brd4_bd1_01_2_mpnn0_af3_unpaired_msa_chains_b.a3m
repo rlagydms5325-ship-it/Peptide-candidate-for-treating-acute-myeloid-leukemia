@@ -1,0 +1,196 @@
+>query
+DATAEGDALLRAAATALLRGDKETARANVAEMEAKGLTPSAQAYRDLARAAKIAGEDALAAEFQAKADALA
+>UniRef90_A0A6H5KWX4/281-321 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Ectocarpus sp. CCAP 1310/34 TaxID=867726 RepID=A0A6H5KWX4_9PHAE
+---------------ACSRgGQWETALALLNEMNTVGLTPNVVSYASAIGACSKGG----------------
+>UniRef90_A0A6H5KWX4/735-767 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Ectocarpus sp. CCAP 1310/34 TaxID=867726 RepID=A0A6H5KWX4_9PHAE
+--------------DACSRGgQWETALALLKEMAAVGLTPNVVSYAL-------------------------
+>UniRef90_A0A7S2AER0/164-201 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Alexandrium andersonii TaxID=327968 RepID=A0A7S2AER0_9DINO
+----------------------------IEQMEARGMKKNLEAYNNVLRACDTAGDTATAEEWFGK-----
+>UniRef90_A0A7S2AER0/713-758 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Alexandrium andersonii TaxID=327968 RepID=A0A7S2AER0_9DINO
+----------------ARQGDVEAAETLIGKMSAAGVAPGREAYLSLLDACATAGDAAGA-EK--------
+>UniRef90_A0A7S2AER0/1332-1371 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Alexandrium andersonii TaxID=327968 RepID=A0A7S2AER0_9DINO
+--------LLRAVASS-VRPDRELAEEMLREMHLRGFTPGQQPFRDLVA----------------------
+>UniRef90_D8LG06/268-300 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=2 Tax=Ectocarpus TaxID=2879 RepID=D8LG06_ECTSI
+-----------------------EALSVLTEMSAKGLTPETISYNMAIRACGRSGR---------------
+>UniRef90_D8LG06/647-685 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=2 Tax=Ectocarpus TaxID=2879 RepID=D8LG06_ECTSI
+-----------------KRGRWEEALDLLREMPAEGLTPDVISYTSAIRACNAEGE---------------
+>UniRef90_A0A8T0HY16/297-333 [subseq from] RRM domain-containing protein n=1 Tax=Ceratodon purpureus TaxID=3225 RepID=A0A8T0HY16_CERPU
+------------------RGDKHSARAAFESMRAAGIDPNVHAYTNLVHAYAVAR----------------
+>UniRef90_D8LIJ9/345-376 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=1 Tax=Ectocarpus siliculosus TaxID=2880 RepID=D8LIJ9_ECTSI
+------------------GGQWETALALLKEMAAVGLTPSVVGYNSAIDA---------------------
+>UniRef90_A0A6P9EL87/292-336 [subseq from] Pentatricopeptide repeat-containing protein At2g02150 n=1 Tax=Juglans regia TaxID=51240 RepID=A0A6P9EL87_JUGRE
+------------------GGDLEAARSLFEKMKQTGLMPDVFTYTSLIDGSEKAGKRKLSRKF--------
+>UniRef90_A0A6P9EL87/362-406 [subseq from] Pentatricopeptide repeat-containing protein At2g02150 n=1 Tax=Juglans regia TaxID=51240 RepID=A0A6P9EL87_JUGRE
+------------------GGDLEAARSLFEKMKQTGLRPDVFTYNSLINGYEKAGKRELSRKF--------
+>UniRef90_A0A6P9EL87/432-476 [subseq from] Pentatricopeptide repeat-containing protein At2g02150 n=1 Tax=Juglans regia TaxID=51240 RepID=A0A6P9EL87_JUGRE
+------------------GGDLEVARSLFEKMKQTGLMPDVVTYNSLIDGYEKAGKRELSGKF--------
+>UniRef90_A0AAE0F8P3/277-323 [subseq from] Uncharacterized protein n=1 Tax=Cymbomonas tetramitiformis TaxID=36881 RepID=A0AAE0F8P3_9CHLO
+-------------------GQWEQAEALLREMSAAGVVPEVTSYSVLAGAAAKRREWELAEQWLRR-----
+>UniRef90_A0AAE0F8P3/487-518 [subseq from] Uncharacterized protein n=1 Tax=Cymbomonas tetramitiformis TaxID=36881 RepID=A0AAE0F8P3_9CHLO
+-----------------KRGDTESAEAILEQMLASGLTPDVVTYSSLIN----------------------
+>UniRef90_UPI001B9278E7/280-323 [subseq from] hypothetical protein n=1 Tax=Burkholderia dolosa TaxID=152500 RepID=UPI001B9278E7
+-------------------GDVARAFKMFAEMKRAGIRPNAITYNTLIKVCGSAGDVARAFEV--------
+>UniRef90_A0A0L0FJ04/1073-1115 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Sphaeroforma arctica JP610 TaxID=667725 RepID=A0A0L0FJ04_9EUKA
+-----------------KKGASHTAQELLAEMKVKGVDPTVQGYTSAVLACERAGEWQAA-----------
+>UniRef90_A0A7S4Q303/37-72 [subseq from] PROP1-like PPR domain-containing protein (Fragment) n=1 Tax=Alexandrium monilatum TaxID=311494 RepID=A0A7S4Q303_9DINO
+--------------VAAKSGEKSRAERLLAEIELAGLKPDTISYNSVIHA---------------------
+>UniRef90_A0A7S4Q303/75-118 [subseq from] PROP1-like PPR domain-containing protein (Fragment) n=1 Tax=Alexandrium monilatum TaxID=311494 RepID=A0A7S4Q303_9DINO
+-----------------KQGDTESARRWLGKMRERGVNPNAISYNILMDAC-VKADDAEGAE---------
+>UniRef90_A0A7S4Q303/180-218 [subseq from] PROP1-like PPR domain-containing protein (Fragment) n=1 Tax=Alexandrium monilatum TaxID=311494 RepID=A0A7S4Q303_9DINO
+-----------------RRGDAEGAERWVLEMEARGLPARVTTYTAVVDACAKSGD---------------
+>UniRef90_A0A7S4Q303/321-356 [subseq from] PROP1-like PPR domain-containing protein (Fragment) n=1 Tax=Alexandrium monilatum TaxID=311494 RepID=A0A7S4Q303_9DINO
+------------------VGDAERAKQVFTQMQAHGIQPNVVSYASLARPYAHR-----------------
+>UniRef90_A0A812RCF7/221-262 [subseq from] PROP1-like PPR domain-containing protein (Fragment) n=2 Tax=Symbiodinium TaxID=2949 RepID=A0A812RCF7_9DINO
+-------------------GDVRNAERFFAEMEAANLCPTTQSFSALINACAKSGETERAA----------
+>UniRef90_A0A812RCF7/358-400 [subseq from] PROP1-like PPR domain-containing protein (Fragment) n=2 Tax=Symbiodinium TaxID=2949 RepID=A0A812RCF7_9DINO
+----------------ATRGDVESAEVWFRRMGEAGLVPDTQSYNNVLAAR----ADARCAET--------
+>UniRef90_A0A812RCF7/606-650 [subseq from] PROP1-like PPR domain-containing protein (Fragment) n=2 Tax=Symbiodinium TaxID=2949 RepID=A0A812RCF7_9DINO
+-----------------KAGDVELAESLVAEMQMRRFEPDQFAFSGLASACAKHGDSSRARE---------
+>UniRef90_A0A2K1J6J6/304-339 [subseq from] RRM domain-containing protein n=1 Tax=Physcomitrium patens TaxID=3218 RepID=A0A2K1J6J6_PHYPA
+------------------RGDKHSARAAFESMRAAGIEPNVHSYTNLIHAYAVA-----------------
+>UniRef90_A0A2K1J6J6/341-369 [subseq from] RRM domain-containing protein n=1 Tax=Physcomitrium patens TaxID=3218 RepID=A0A2K1J6J6_PHYPA
+--------------------DLRGAIACVEEMEAEGVSPNAATYSVIIS----------------------
+>UniRef90_A0A7I4E201/279-313 [subseq from] RRM domain-containing protein n=6 Tax=Physcomitrium patens TaxID=3218 RepID=A0A7I4E201_PHYPA
+------------------RGDKRGARVTFEKMRAAGIDSSVHAYNNLIRAYIM------------------
+>UniRef90_A0A7S4LFW1/336-391 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=1 Tax=Eutreptiella gymnastica TaxID=73025 RepID=A0A7S4LFW1_9EUGL
+-------ALIHAAAVA---RDLPAAMGMFEDMQLEGIKPNPHTYSSLIKATESEGQWRTALELHAQ-----
+>UniRef90_U5D191/316-354 [subseq from] RRM domain-containing protein n=4 Tax=Amborella trichopoda TaxID=13333 RepID=U5D191_AMBTC
+-----------------KRGDKHHARATFESMRARGIEPSSYVYTNLVHAYAVAKD---------------
+>UniRef90_U5D191/634-679 [subseq from] RRM domain-containing protein n=4 Tax=Amborella trichopoda TaxID=13333 RepID=U5D191_AMBTC
+--------------------QMEKAVAMIDEMSLAGLTPNEHTYTTIMQGYASLGETRKAFEYFTK-----
+>UniRef90_U5D191/772-803 [subseq from] RRM domain-containing protein n=4 Tax=Amborella trichopoda TaxID=13333 RepID=U5D191_AMBTC
+------------------AGDMQRAVQTVKEMEAVGVKPNIKTYTTLING---------------------
+>UniRef90_A0A7N0UWU1/496-529 [subseq from] Pentatricopeptide repeat-containing protein n=1 Tax=Kalanchoe fedtschenkoi TaxID=63787 RepID=A0A7N0UWU1_KALFE
+----------------LKCGDWEEAKRLVCEMKSKGISPDVATYSTMIHG---------------------
+>UniRef90_A0A8B9AIF7/383-414 [subseq from] Pentatricopeptide repeat-containing protein At2g15630, mitochondrial n=2 Tax=Arecaceae TaxID=4710 RepID=A0A8B9AIF7_PHODC
+----------------FMEGRNEEANALIKEMEAKGMAPDAITYNILI-----------------------
+>UniRef90_A0A7S1LSP3/10-70 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Alexandrium catenella TaxID=2925 RepID=A0A7S1LSP3_ALECA
+-ATAYG-ALCRSYANAgNVKGTI----ECFQRMEAKRLSPGLEGCNNVLRACDTAGDVAVAEEWFEK-----
+>UniRef90_A0ABD3H6X7/262-300 [subseq from] Uncharacterized protein n=1 Tax=Riccia sorocarpa TaxID=122646 RepID=A0ABD3H6X7_9MARC
+-----------------QRGDKHNARSAFERMRAARIPPSVHAYTSLVHAYALASD---------------
+>UniRef90_A0A507FAQ9/875-917 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Spizellomyces sp. 'palustris' TaxID=117820 RepID=A0A507FAQ9_9FUNG
+-------------STSARAGDAALVHSFLVQMEQQGFTPDSSTYETLWQGYAVAGN---------------
+>UniRef90_A0AAE0H080/810-851 [subseq from] Pentatricopeptide repeat-containing protein n=1 Tax=Cymbomonas tetramitiformis TaxID=36881 RepID=A0AAE0H080_9CHLO
+-------------------GQLELAEALMDEMQRADVMPSAATYTALINASRRSGEPESAM----------
+>UniRef90_A0AAE0H080/843-881 [subseq from] Pentatricopeptide repeat-containing protein n=1 Tax=Cymbomonas tetramitiformis TaxID=36881 RepID=A0AAE0H080_9CHLO
+-----------------RSGEPESAMAWLEKMRAAGITPDVFTYTSCIGACGRAGQ---------------
+>UniRef90_A0A813LM13/419-452 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=1 Tax=Polarella glacialis TaxID=89957 RepID=A0A813LM13_POLGL
+-----------------ARGESQKARALIAELRAEGLTPDCVSFNCLISAA--------------------
+>UniRef90_A0A813LM13/666-701 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=1 Tax=Polarella glacialis TaxID=89957 RepID=A0A813LM13_POLGL
+-----------------RAGDADAARALLEEMQKEGIQPNTITYSSLVKAYCV------------------
+>UniRef90_A0A7I8K9D1/337-374 [subseq from] Uncharacterized protein n=1 Tax=Spirodela intermedia TaxID=51605 RepID=A0A7I8K9D1_SPIIN
+-------------------GRPAAAKQLVAEMEATGISPDGYTYSILFSGGLAAGDS--------------
+>UniRef90_UPI002250BD41/248-279 [subseq from] pentatricopeptide repeat-containing protein At5g61990, mitochondrial-like isoform X1 n=2 Tax=Diospyros lotus TaxID=55363 RepID=UPI002250BD41
+------------------SGDLQQARYIFEEMVAKGLKPNAVVYTSLIAA---------------------
+>UniRef90_UPI002250BD41/458-497 [subseq from] pentatricopeptide repeat-containing protein At5g61990, mitochondrial-like isoform X1 n=2 Tax=Diospyros lotus TaxID=55363 RepID=UPI002250BD41
+------------------HGDIEKAFLLLEEMHAKGITTNIASYNILINGLFKAGETD-------------
+>UniRef90_A0A397YJS8/42-71 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=1 Tax=Brassica campestris TaxID=3711 RepID=A0A397YJS8_BRACM
+-----------------LRGRIEGARMVIKEMKSKGFKPDLQTYNPI------------------------
+>UniRef90_A0A397YJS8/110-142 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=1 Tax=Brassica campestris TaxID=3711 RepID=A0A397YJS8_BRACM
+------------------KGDLETAFAYRDEMMKKGFAPTFYTYNTLIHGL--------------------
+>UniRef90_W1NYG7/118-160 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=4 Tax=Amborella trichopoda TaxID=13333 RepID=W1NYG7_AMBTC
+--------------------EIEKAKEILSEMETKGCAPNAITYNTLILGLCKAGSLSEAFEL--------
+>UniRef90_W1NYG7/502-538 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein n=4 Tax=Amborella trichopoda TaxID=13333 RepID=W1NYG7_AMBTC
+-------------------GKMEEAFGVLSEMHSKGLTPNVYTYTALISGFCKMGE---------------
+>UniRef90_A0A7S4D689/296-345 [subseq from] PROP1-like PPR domain-containing protein n=1 Tax=Heterosigma akashiwo TaxID=2829 RepID=A0A7S4D689_HETAK
+-------------------GDAARCQQCYDQMVAAGVEPNAQIFCTLMLGYANAGETALMEEWFGKMQA--
+>UniRef90_A0A3B6DRX7/7-45 [subseq from] PROP1-like PPR domain-containing protein n=2 Tax=Triticinae TaxID=1648030 RepID=A0A3B6DRX7_WHEAT
+-----------------KRGDKHHARATFENMRARGIEPNAFVFTSLVHAYAVARD---------------
+>SRR6185312_12886380/108-139 [subseq from] SRR6185312_12886380
+--------------------EYDTARAVVDEMKAAGLIPDVVTYTTLVGKAK-------------------
+>SRR6185312_12886380/140-170 [subseq from] SRR6185312_12886380
+--------------------DPKTARVIIQEMRAVGIVPNIYTYNTLVAAA--------------------
+>SRR6185312_12886380/203-235 [subseq from] SRR6185312_12886380
+-------------------KDYDTARTIVKEMRAAGIVPNLYTYNTLVGKAK-------------------
+>SRR6185312_12886380/236-267 [subseq from] SRR6185312_12886380
+--------------------DPKTARVVIGEMRAAGIMPNVITYNILVAATK-------------------
+>SRR6185312_12886380/285-311 [subseq from] SRR6185312_12886380
+--------------------DPTTARTIIAEMKAAGIAPNVTTYNTL------------------------
+>SRR6185312_12886380/381-407 [subseq from] SRR6185312_12886380
+--------------------DYSTASALVAEMKAAGISPTRTTYNNM------------------------
+>SRR6185312_12886380/413-440 [subseq from] SRR6185312_12886380
+--------------------DYTTARALIAKMEATGMPPIRTTYNNLI-----------------------
+>SRR6185312_12886380/445-488 [subseq from] SRR6185312_12886380
+--------------------DYTTARAIVAEMEAAGISPSIGSYSALAAVAPdYATARAVIAEM--------
+>SRR6185312_15448277/501-534 [subseq from] SRR6185312_15448277
+------------------AKDYDTARTIVKEMRAAGIVPNLYTYSTLVSKAK-------------------
+>SRR6185312_15448277/535-566 [subseq from] SRR6185312_15448277
+--------------------DYDTVREVVSEMKVGGITPNVNTYNILVAATK-------------------
+>SRR6185312_15448277/584-611 [subseq from] SRR6185312_15448277
+--------------------DPTTARTIIAEMKAAGIAPNVTTYNTLL-----------------------
+>SRR5215203_3314231/8-63 [subseq from] SRR5215203_3314231
+--------LARLAEVLVAAGDTDRARALVAEVEAvaRSITDPDRQIRVLARLAEVlvaAGDTDR------------
+>SRR5215203_3314231/48-94 [subseq from] SRR5215203_3314231
+--------LARLAEVLVAAGDTDRARALVAEVEAvaRSITDPDRQIRVLARLAEV------------------
+>SRR5713226_1007508/63-108 [subseq from] SRR5713226_1007508
+--------------------DPDTAERWLAEMTAAGLQPNVITFTTLiAKAPNLAAAEERLAELRA------
+>SRR5713226_1007508/319-364 [subseq from] SRR5713226_1007508
+--------------------DPDTAERWLAEMTAAGLQPNVVTFTTLiAKAPNLAAAEKRLAEMRA------
+>SRR5713226_1007508/382-428 [subseq from] SRR5713226_1007508
+-------------------PDPDTAEKRLAEMKAAGLQPNVVTFTTLiAKAPNLAAAEERLAEMKA------
+>A0A246HC24_9BURK/193-234 [subseq from] A0A246HC24_9BURK
+------------------AGDPVGARAAFDEMEPKGLAPNVVTYGALISAYEKAGDPAGA-----------
+>A0A246HC24_9BURK/228-275 [subseq from] A0A246HC24_9BURK
+------------------AGDPAGARAVFDAMEAKGLAPNVVTCNALISAYEKAGDPAGArAVFDA------
+>A0A246HC24_9BURK/263-309 [subseq from] A0A246HC24_9BURK
+------------------AGDPAGARAVFDAMAPKGLVPNVVTYSALISAYEKAGDPAGArAAFD-------
+>A0A246HC24_9BURK/298-336 [subseq from] A0A246HC24_9BURK
+------------------AGDPAGARAAFDAMEAKGLAPDVVTHSALISAYEKAGDP--------------
+>A0A246HC24_9BURK/333-374 [subseq from] A0A246HC24_9BURK
+------------------AGDPVGARAAFDEMARKGLAPDVVTYSALISAYEKAGDPAGA-----------
+>A0A246HC24_9BURK/368-407 [subseq from] A0A246HC24_9BURK
+------------------AGDPAGARAVFDAMETKGLAPNVVTYNALISAYEKAGDPA-------------
+>A0A246HC24_9BURK/404-445 [subseq from] A0A246HC24_9BURK
+-------------------GDPAGGRAAFDEMATKGLAPDVVTYNALISAYIAAGEEGKAL----------
+>SRR5579885_876343/454-490 [subseq from] SRR5579885_876343
+---------------------EEGARAILKEMTDNGVTPDVVSYSTLLKLVKS-EEDAR------------
+>ERR1719198_2148179/211-253 [subseq from] ERR1719198_2148179
+-------------NNAAKAGDPDKAEALMREIEGMGLQPDAISYNSVIHACAKQGA---------------
+>ERR1719198_2148179/356-400 [subseq from] ERR1719198_2148179
+------------------SGDAEGAERWVHEMESRGLVPRVTTYTAVVDACAKCGDVTRAEKW--------
+>ERR1719198_2148179/495-532 [subseq from] ERR1719198_2148179
+-----------------KAGNAEQAMAVFTQMESKGIKPNVVSYASLARPFAHRG----------------
+>ERR1719296_440841/201-245 [subseq from] ERR1719296_440841
+-------------DAAARQGDKEKAEKLFAELESSGVQPDSVSYNLVIRACAKRGHVG-------------
+>ERR1719296_440841/310-353 [subseq from] ERR1719296_440841
+-----------------RRGDVAAAEAWLSKMVAAGVQPDAVSYNSLIHACSVKGAA-QAAE---------
+>ERR1719296_440841/489-525 [subseq from] ERR1719296_440841
+------------------AGDAERAMRIFRRMQARGLKPHAVAYAALARPFAYRG----------------
+>A0A1Q9EX46_SYMMI/249-291 [subseq from] A0A1Q9EX46_SYMMI
+-------------------GDVRNAERFFAEMEAANLQPTKQSFSALINACAKSGETERAAT---------
+>A0A1Q9EX46_SYMMI/354-391 [subseq from] A0A1Q9EX46_SYMMI
+-------------------GNEEECQRYLHEMQQRGVTPTTATYSTLIKCSATRGDV--------------
+>A0A1Q9EX46_SYMMI/634-677 [subseq from] A0A1Q9EX46_SYMMI
+-----------------KAGDVELAESLVAEMQRRQLEPDQFAFSGWASACAKRGDSSGAR----------
+>ERR1035441_474581/325-377 [subseq from] ERR1035441_474581
+--------------TLMDKADFQGGKELLAEMREKGIAPNVITYNTLMDKADFQGGKELLAEMREKG----
+>ERR1035441_474581/360-408 [subseq from] ERR1035441_474581
+------------------KADFQGGKELLAEMREKGIAPDVTTYSTLMEKADFRGGKELLAEMREKG----
+>ERR1035441_474581/389-439 [subseq from] ERR1035441_474581
+----------------MEKADFRGGKELLAEMREKGIAPDVITYSTLMDKADFQGGKELLAEMREKG----
+>ERR1035441_474581/418-470 [subseq from] ERR1035441_474581
+--------------TLMDKADFQGGKELLAEMREKGIAPDVITYSTLMDKADFRGGKELLAEMREKG----
+>ERR1035441_474581/453-501 [subseq from] ERR1035441_474581
+------------------KADFRGGKELLAEMREKGIAPNVITYSMLMGKADFRGGKELLAEMREKG----
+>ERR1700691_6029593/207-253 [subseq from] ERR1700691_6029593
+-------------------KDYEPARTVLAEMQAAGIAPNVVTFNTLIDKAKDyESARTVLAEMQA------
+>ERR1700691_6029593/272-299 [subseq from] ERR1700691_6029593
+--------------------DYESARTVLAEMQAAGIPPNVVTFNTLV-----------------------
+>ERR1719221_2505411/311-348 [subseq from] ERR1719221_2505411
+----------------------------LEEMQSKGLAPNAITYNTLAWACQRIGDQAKARDFKQK-----
+>ERR1719401_1069674/407-439 [subseq from] ERR1719401_1069674
+--------------AALPGGDVEAAEAIVATMESKDIVPDLVTYSTI------------------------
+>ERR1719401_1069674/446-491 [subseq from] ERR1719401_1069674
+------------------AGDAEGARHWLYNVERAGLEPDLKCYNQVIKACARAGNSTAAEHFA-------
+>ERR1719401_1069674/559-604 [subseq from] ERR1719401_1069674
+------------------TGNLEAAEAWLAQMLAEGIEPDARCYAALARGHLEQGRGAEAARWR-------
+>ERR1719387_87195/269-307 [subseq from] ERR1719387_87195
+-----------------ARGDFASAKAAMAAMEAQGLAPDTASYNCLVSTAVTAGN---------------
+>MGYP002629382268/295-329 [subseq from] FL=0
+----------------------------FAEMQGRGLQPDAQIYEAGIRACEMGSQWQLTLQL--------
+>MGYP005995484701/337-368 [subseq from] FL=0
+------------------------IRSVMAEMAAAGVTPNEVSYTTLAAAYPTAEE---------------
+>MGYP002629933138/282-331 [subseq from] FL=0
+------------ATSACDKGDKvEKAMELVAEMQQRGLLPEASAYTALISACEMSHMVVKAV----------
+>MGYP002629933138/350-391 [subseq from] FL=0
+----------NAATSACEKGDKvKKAMEPIAERKQRGLIPQASTYTAISACE--------------------
