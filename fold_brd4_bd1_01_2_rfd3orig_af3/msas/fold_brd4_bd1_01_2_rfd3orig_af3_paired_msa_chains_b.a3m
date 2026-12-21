@@ -1,0 +1,96 @@
+>query
+DAVKEGNELLLSAALAFALGNIDNAKDLLAQLDVLGLIPSTAAYMDVAKAAALAAQHKLSAEFLSEANFQA
+>tr|D8LII2|D8LII2_ECTSI/47-93 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0022_0126 PE=4 SV=1
+-------------------GQWEQAVRLLREMPTEGAAPDLSAYSAVIDACAKGGQWKMAVFFLME-----
+>tr|D8LII2|D8LII2_ECTSI/222-269 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0022_0126 PE=4 SV=1
+-------------------GRWKEAVSLLRKIPTVGLTPNVISYSSVITACAKEGQWKIALDLLREM----
+>tr|A0A6H5K762|A0A6H5K762_9PHAE/183-229 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus sp. CCAP 1310/34 OX=867726 GN=ESUBFT_303_9 PE=4 SV=1
+-------------------GQWEQAVRLLREMPTEGAAPDLSAYSAVIDACAKGGQWKMAVFFLME-----
+>tr|A0A6H5K762|A0A6H5K762_9PHAE/358-405 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus sp. CCAP 1310/34 OX=867726 GN=ESUBFT_303_9 PE=4 SV=1
+-------------------GRWKEAVSLLRKIPTVGLTPNVISYSSVITACAKEGQWKIALDLLREM----
+>tr|A0AAD9WPI2|A0AAD9WPI2_9ROSI/335-362 [subseq from] Pentatricopeptide repeat-containing protein OS=Dipteronia dyeriana OX=168575 GN=Ddye_026391 PE=3 SV=1
+-----------------KIGNLEEAKRLFEEMEKMGARPNTVTYN--------------------------
+>tr|A0AAD9WPI2|A0AAD9WPI2_9ROSI/544-572 [subseq from] Pentatricopeptide repeat-containing protein OS=Dipteronia dyeriana OX=168575 GN=Ddye_026391 PE=3 SV=1
+----------------FKKGNLEEAKRLFEEMEKMGVRPNTITYS--------------------------
+>tr|A0AAD9TM58|A0AAD9TM58_9ROSI/335-362 [subseq from] Pentatricopeptide repeat-containing protein OS=Dipteronia dyeriana OX=168575 GN=Ddye_026429 PE=3 SV=1
+-----------------KIGNLDEAKKLFKEMEKKGVRPNTVTYS--------------------------
+>tr|A0AAD9TM58|A0AAD9TM58_9ROSI/369-398 [subseq from] Pentatricopeptide repeat-containing protein OS=Dipteronia dyeriana OX=168575 GN=Ddye_026429 PE=3 SV=1
+----------------FKKGNIEEAKRLFEEMEKMGVRPDTITYNS-------------------------
+>tr|A0A9D4V4D9|A0A9D4V4D9_ADICA/96-124 [subseq from] Pentatricopeptide repeat-containing protein OS=Adiantum capillus-veneris OX=13818 GN=GOP47_0006433 PE=3 SV=1
+--------------------EIDKALTLLAQMEKRGCIPDVVTYSSVMD----------------------
+>tr|A0A7S4RTL7|A0A7S4RTL7_9DINO/182-225 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Alexandrium monilatum OX=311494 GN=AMON00008_LOCUS40322 PE=4 SV=1
+-----------------ELGLPEGAEEWFGRMEAARLEPSMEAYKFLVKAYALAKQPEKAA----------
+>tr|A0A7S4RTL7|A0A7S4RTL7_9DINO/329-385 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Alexandrium monilatum OX=311494 GN=AMON00008_LOCUS40322 PE=4 SV=1
+---------LGSAISAFAqAGRADDAAALLAQGEAAGVGAGSVAFAGLINACAKAGRAEEAAEWLG------
+>tr|A0A7S4RTL7|A0A7S4RTL7_9DINO/475-526 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Alexandrium monilatum OX=311494 GN=AMON00008_LOCUS40322 PE=4 SV=1
+---------------AFAKdGQVDRAAEWLGEMEHAGVAPSAGVYGSAIAALATAGRYRDALEWLGK-----
+>tr|A0A7S4RTL7|A0A7S4RTL7_9DINO/795-839 [subseq from] PROP1-like PPR domain-containing protein (Fragment) OS=Alexandrium monilatum OX=311494 GN=AMON00008_LOCUS40322 PE=4 SV=1
+------------------AGRVDDAIDCLEACEDAGIRPNEAAYARIISGCAKAGRTLEAAAW--------
+>tr|A0A5C7I7Z3|A0A5C7I7Z3_9ROSI/362-388 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Acer yangbiense OX=1000413 GN=EZV62_006542 PE=3 SV=1
+------------------KGNLEEAKGLFGEMEKMGVRPNTVTYS--------------------------
+>tr|A0A5C7I7Z3|A0A5C7I7Z3_9ROSI/395-423 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Acer yangbiense OX=1000413 GN=EZV62_006542 PE=3 SV=1
+----------------FKKGNLEEAKRLFEEMEKMGMRPNTVTYS--------------------------
+>tr|A0A9D4V3W3|A0A9D4V3W3_ADICA/148-176 [subseq from] Pentatricopeptide repeat-containing protein OS=Adiantum capillus-veneris OX=13818 GN=GOP47_0006854 PE=3 SV=1
+--------------------EIDKALTLLAQMEKRGCIPDVVTYSSVMD----------------------
+>tr|D8LIH3|D8LIH3_ECTSI/255-311 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0022_0113 PE=4 SV=1
+------NVIVYSAAISACRkgGQWETAVDLLKEMPAVGLAPDVITYSTVIDACAKRGQWEPAF----------
+>tr|D8LIH3|D8LIH3_ECTSI/552-589 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0022_0113 PE=4 SV=1
+---------------------WEEALDVLGEMPTMGLVPDAISYRTAIDACAKGDRWKE------------
+>tr|A0A6H5JCF4|A0A6H5JCF4_9PHAE/537-583 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus sp. CCAP 1310/34 OX=867726 GN=ESUBFT_122_23 PE=4 SV=1
+-------------------GQWERAVELLRQMPTKGLTPNVITYNSVIKACGRGGEWEKALDLLKE-----
+>tr|D8LIG2|D8LIG2_ECTSI/339-379 [subseq from] PROP1-like PPR domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0022_0097 PE=4 SV=1
+----------------------KEALDLLREMTTVGLVPTVISYNSATAACAVNGRWVEALEL--------
+>tr|A0A6H5L5M2|A0A6H5L5M2_9PHAE/252-293 [subseq from] PROP1-like PPR domain-containing protein OS=Ectocarpus sp. CCAP 1310/34 OX=867726 GN=ESUBFT_903_7 PE=4 SV=1
+------------------GGQWETAVDLLQEMPAVGLAPDVITYSTVIDACAKRGQWEPA-----------
+>tr|A0A6H5L5M2|A0A6H5L5M2_9PHAE/431-474 [subseq from] PROP1-like PPR domain-containing protein OS=Ectocarpus sp. CCAP 1310/34 OX=867726 GN=ESUBFT_903_7 PE=4 SV=1
+----------------------EQALWLLREMPATGLIPNVISYNSAIDACAKTGRSKIAVDLLRE-----
+>tr|A0A1Q3B579|A0A1Q3B579_CEPFO/200-244 [subseq from] PPR domain-containing protein/PPR_1 domain-containing protein/PPR_2 domain-containing protein (Fragment) OS=Cephalotus follicularis OX=3775 GN=CFOL_v3_06701 PE=3 SV=1
+--------------------RVDEAMRLFDEMSQIGLIPNTVTYTTLIGGLYLAGRDVAAKELFK------
+>tr|D8LG06|D8LG06_ECTSI/579-625 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Ectocarpus siliculosus OX=2880 GN=Esi_0155_0034 PE=4 SV=1
+-------------------GQWERAVELLRQMPTKGLTPNVITYNSVIKACGRGGEWEKALDLLKE-----
+>tr|A0A151RNT5|A0A151RNT5_CAJCA/374-423 [subseq from] Uncharacterized protein OS=Cajanus cajan OX=3821 GN=KK1_034292 PE=3 SV=1
+-----------------EMGRIREAKDIFNDLHNCGLLPDSVTYNMMMKCYSKAGQIDKAIKLLTEM----
+>tr|A0AAD9WPJ3|A0AAD9WPJ3_9ROSI/23-51 [subseq from] Pentatricopeptide repeat-containing protein OS=Dipteronia dyeriana OX=168575 GN=Ddye_026421 PE=3 SV=1
+------------------RGEVDKAKDLMEEMVTKGIEPNVVTYNTL------------------------
+>tr|A0AAN9XUV9|A0AAN9XUV9_PSOTE/484-532 [subseq from] PROP1-like PPR domain-containing protein OS=Psophocarpus tetragonolobus OX=3891 GN=VNO78_00811 PE=3 SV=1
+-----------------EIGRIGEAKDIFNDLHNCGLSPDSITYNMMMKCYSKAGQIDKATKLLTE-----
+>tr|A0AA86SVM1|A0AA86SVM1_9FABA/477-525 [subseq from] Pentatricopeptide repeat-containing protein OS=Sphenostylis stenocarpa OX=92480 GN=AYBTSS11_LOCUS25696 PE=4 SV=1
+-----------------ETGRIREAKDIFNDLHNCGLLPDSVTYNMMMKCYSKAGQIDKSTKLLTE-----
+>tr|A0A199UCN5|A0A199UCN5_MANES/446-483 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Manihot esculenta OX=3983 GN=MANES_S007300 PE=3 SV=1
+---------------------IDDAKDIFVEMSHKGLVPNAVTYSTLIKGMFQAGRPQT------------
+>tr|A0A199UCN5|A0A199UCN5_MANES/966-1002 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Manihot esculenta OX=3983 GN=MANES_S007300 PE=3 SV=1
+---------------------IDDAKDIFVEMSHKGLVPNAVTYSTLIKGMFEAGRPQ-------------
+>tr|A0A804PJE9|A0A804PJE9_MAIZE/356-403 [subseq from] Pentatricopeptide repeat-containing protein OS=Zea mays OX=4577 PE=1 SV=1
+------------------VGRVDDAVELLSRLKSYGCKPDTIAYTTVLKGLCSTEQWERAEELMAE-----
+>tr|A0A7G4WFU8|A0A7G4WFU8_POPTO/225-253 [subseq from] Restorer of fertility-like 30 OS=Populus tomentosa OX=118781 GN=RFL30 PE=2 SV=1
+--------------------RIDEAKQIFDEMSFRGLFPNTATYNTLIS----------------------
+>tr|A0A7G4WFU8|A0A7G4WFU8_POPTO/295-320 [subseq from] Restorer of fertility-like 30 OS=Populus tomentosa OX=118781 GN=RFL30 PE=2 SV=1
+--------------------RIDEAKQLFDEMSFRGLIPNTASYNT-------------------------
+>tr|A0AAD9TMS2|A0AAD9TMS2_9ROSI/403-433 [subseq from] Pentatricopeptide repeat-containing protein OS=Dipteronia dyeriana OX=168575 GN=Ddye_026478 PE=3 SV=1
+---------------YFKTGNIEKAKRLFEEMEKKGVTPNTVTYTA-------------------------
+>tr|A0A6J1KZE2|A0A6J1KZE2_CUCMA/233-262 [subseq from] Pentatricopeptide repeat-containing protein At5g14770, mitochondrial isoform X2 OS=Cucurbita maxima OX=3661 GN=LOC111499638 PE=3 SV=1
+------------------SGRMEEAEDLIAKMESGGLIPDLVNYTNLM-----------------------
+>tr|A0A7N0UTF9|A0A7N0UTF9_KALFE/193-240 [subseq from] Pentatricopeptide repeat-containing protein OS=Kalanchoe fedtschenkoi OX=63787 PE=3 SV=1
+------------------SGQMDEAKTVLAEMKINGILPNVVTYSSLVNGFSKAGDFEEARDIISE-----
+>tr|A0A7N0UTF9|A0A7N0UTF9_KALFE/228-272 [subseq from] Pentatricopeptide repeat-containing protein OS=Kalanchoe fedtschenkoi OX=63787 PE=3 SV=1
+------------------AGDFEEARDIISEMKSHGVLPNLITYNSIIKGLCSAGNWKEADSL--------
+>tr|A0AAW0M3E7|A0AAW0M3E7_QUESU/307-342 [subseq from] Pentatricopeptide repeat-containing protein OS=Quercus suber OX=58331 GN=PTAC2_1 PE=3 SV=1
+--------------------LHEDAKKILVKMNEKGIVPSSKAYTGVIEAYGQTAL---------------
+>tr|A0AAW0M3E7|A0AAW0M3E7_QUESU/924-959 [subseq from] Pentatricopeptide repeat-containing protein OS=Quercus suber OX=58331 GN=PTAC2_1 PE=3 SV=1
+--------------------LHEDAKKILVKMNEKGIVPSSKAYTGVIEAYGQTAL---------------
+>tr|A0A9R1Q1B9|A0A9R1Q1B9_TRITD/549-579 [subseq from] Protein Rf1, mitochondrial OS=Triticum turgidum subsp. durum OX=4567 GN=TRITD_2Bv1G245750 PE=4 SV=1
+--------------AMFKTRRIEEAKDLFATISTIGLVPSVVTYS--------------------------
+>tr|A0A9R1Q1B9|A0A9R1Q1B9_TRITD/803-833 [subseq from] Protein Rf1, mitochondrial OS=Triticum turgidum subsp. durum OX=4567 GN=TRITD_2Bv1G245750 PE=4 SV=1
+--------------AMFKTRRIEEAKDLFATISAIGLVPSVVTYS--------------------------
+>tr|A0A5N6R8W2|A0A5N6R8W2_9ROSI/477-526 [subseq from] Uncharacterized protein OS=Carpinus fangiana OX=176857 GN=FH972_013044 PE=3 SV=1
+----------------AAMGRLEEAKDMFNGIKNSGLAPDTVTYNMMMKCYSRAGQVDEAIKLLSE-----
+>tr|A0A3N7HPN1|A0A3N7HPN1_POPTR/379-408 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Populus trichocarpa OX=3694 GN=POPTR_016G025600 PE=3 SV=1
+--------------------RIDEAKQIFDEMSFRGLIPNTATYNTLISG---------------------
+>tr|A0A3N7HPN1|A0A3N7HPN1_POPTR/449-474 [subseq from] Pentacotripeptide-repeat region of PRORP domain-containing protein OS=Populus trichocarpa OX=3694 GN=POPTR_016G025600 PE=3 SV=1
+--------------------RIDEAKQLFDEMSFRGLIPNTASYNT-------------------------
+>tr|A0A3L6EJY4|A0A3L6EJY4_MAIZE/349-396 [subseq from] Pentatricopeptide repeat-containing protein OS=Zea mays OX=4577 GN=At1g09900_4 PE=3 SV=1
+------------------VGRVDDAVELLSRLKSYGCKPDTIAYTTVLKGLCSTEQWERAEELMAE-----
+>tr|A0AAD6LIU1|A0AAD6LIU1_9ROSI/379-407 [subseq from] Uncharacterized protein OS=Populus alba x Populus x berolinensis OX=444605 GN=NC653_035884 PE=3 SV=1
+--------------------RIDEAKQFFDEMSFRGLIPNTATYNTLIS----------------------
+>tr|A0AAD6LIU1|A0AAD6LIU1_9ROSI/449-477 [subseq from] Uncharacterized protein OS=Populus alba x Populus x berolinensis OX=444605 GN=NC653_035884 PE=3 SV=1
+--------------------RIDEAKQLFDEMSFRGLIPNTASYNTLIS----------------------
