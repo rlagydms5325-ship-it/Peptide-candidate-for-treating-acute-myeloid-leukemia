@@ -1,0 +1,20 @@
+{
+    "numSequences": 4,
+    "temperature": 0.1,
+    "modelType": "proteinmpnn",
+    "noiseLevel": "0.2",
+    "omitAAs": "C",
+    "verifySequences": "verify-none",
+    "pdbFile_maxChainResidues": 127,
+    "designedChains": [
+        "B"
+    ],
+    "designedResidues": {
+        "B": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71"
+    },
+    "submit_method": "api",
+    "verifyTopK": 0,
+    "_pdbFile_residueCount": 198,
+    "pdbFile": "rlagydms5325@gmail.com/work-inputs-deb74ae3-9739-4e66-b0a1-19e414ae0b13/pdbFile/0/BRD4_BD1_Binder_01_2.pdb",
+    "type": "proteinmpnn"
+}

@@ -1,0 +1,44 @@
+Running job BRD4_BD1_Binder_01
+Running: rfd3 design out_dir=/home/ubuntu/jobs/68a8c1f0-0bbb-48d5-bb0c-184cc01f2f40/out inputs=/home/ubuntu/jobs/68a8c1f0-0bbb-48d5-bb0c-184cc01f2f40/config.json diffusion_batch_size=4 n_batches=1 ckpt_path=/weights/rfd3_latest.ckpt inference_sampler.step_scale=1.5 inference_sampler.gamma_0=0.6
+[rfdiffusion3-opt] ACTIVE mode=fast levers=chunk/token-pair-row-blocks@own,cudagraph/token-pair-blocks@own,fuse/token-pair-block@own,dedupe/token-pair-shared-rows@own,chunk/atom-attention-query-blocks@own,attention/dense-sdpa-atom@lit,attention/dense-sdpa-token@lit,cudagraph/token-transformer@own,hoist/atom-pair-bias@lit,startup/lean-imports@lit,startup/lazy-recycle-schedule@own,load/checkpoint-mmap@lit,write/sparse-clash-metrics@own,write/element-mass-cache@own,host/fast-exit@lit
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+11:32:59 DEBUG transforms: Debug mode is on
+11:32:59 WARNING rfd3.model.layers.layer_utils: [rank: 0] Using nn.RMSNorm instead of apex.normalization.fused_layer_norm.FusedRMSNorm.Ensure you're using the correct apptainer
+/app/foundry/.venv/lib/python3.12/site-packages/hydra/_internal/config_loader_impl.py:216: UserWarning: provider=hydra.searchpath in main, path=configs is not available.
+  warnings.warn(
+11:33:00 INFO rfd3.engine: [rank: 0] Outputs will be written to /home/ubuntu/jobs/68a8c1f0-0bbb-48d5-bb0c-184cc01f2f40/out.
+11:33:00 INFO rfd3.engine: [rank: 0] Found 0 existing example IDs in the output directory (0 total).
+Using bfloat16 Automatic Mixed Precision (AMP)
+You are using a CUDA device ('NVIDIA L40S') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+11:33:01 WARNING atomworks.io: We can't fix formal charges without building from templates, as we need to know the true number of hydrogens bonded to a given atom, not the inferred number. This may lead to occasional inaccuracies after adding inter-residue bonds. To avoid this and fix formal charges, set `add_missing_atoms = True`.
+11:33:01 WARNING atomworks.io: Chain A contains both polymer and non-polymer residues; separating them for processing, naming the non-polymer residues as C.
+11:33:01 WARNING atomworks.io: Chain B contains both polymer and non-polymer residues; separating them for processing, naming the non-polymer residues as D.
+11:33:01 WARNING atomworks.io: The `extra_fields` argument will be ignored if there is no CIF file input.
+11:33:13 INFO rfd3.engine: [rank: 0] Finished inference batch in 11.38 seconds.
+11:33:13 INFO rfd3.engine: [rank: 0] Outputs for config_BRD4_BD1_Binder_01_0_model_0 written to /home/ubuntu/jobs/68a8c1f0-0bbb-48d5-bb0c-184cc01f2f40/out/config_BRD4_BD1_Binder_01_0_model_0.
+11:33:13 INFO rfd3.engine: [rank: 0] Outputs for config_BRD4_BD1_Binder_01_0_model_1 written to /home/ubuntu/jobs/68a8c1f0-0bbb-48d5-bb0c-184cc01f2f40/out/config_BRD4_BD1_Binder_01_0_model_1.
+11:33:13 INFO rfd3.engine: [rank: 0] Outputs for config_BRD4_BD1_Binder_01_0_model_2 written to /home/ubuntu/jobs/68a8c1f0-0bbb-48d5-bb0c-184cc01f2f40/out/config_BRD4_BD1_Binder_01_0_model_2.
+11:33:13 INFO rfd3.engine: [rank: 0] Outputs for config_BRD4_BD1_Binder_01_0_model_3 written to /home/ubuntu/jobs/68a8c1f0-0bbb-48d5-bb0c-184cc01f2f40/out/config_BRD4_BD1_Binder_01_0_model_3.
+[rfdiffusion3-opt] LEVER name=chunk/token-pair-row-blocks@own state=on served=398 selfcheck_s_rounding=2 selfcheck_z_rounding=2
+[rfdiffusion3-opt] LEVER name=cudagraph/token-pair-blocks@own state=on served=398 captured=1 selfcheck_bias_rounding=4 selfcheck_z_rounding=2
+[rfdiffusion3-opt] LEVER name=fuse/token-pair-block@own state=on served=398 built=1
+[rfdiffusion3-opt] LEVER name=dedupe/token-pair-shared-rows@own state=on served=398
+[rfdiffusion3-opt] LEVER name=chunk/atom-attention-query-blocks@own state=on served=0 not_needed_dense_attention_served=1791
+[rfdiffusion3-opt] LEVER name=attention/dense-sdpa-atom@lit state=on served=1791
+[rfdiffusion3-opt] LEVER name=attention/dense-sdpa-token@lit state=on served=18
+[rfdiffusion3-opt] LEVER name=cudagraph/token-transformer@own state=on served=398 captured=1 selfcheck_equal=1
+[rfdiffusion3-opt] LEVER name=hoist/atom-pair-bias@lit state=on served=1785 computed=6
+[rfdiffusion3-opt] LEVER name=startup/lean-imports@lit state=on served=1
+[rfdiffusion3-opt] LEVER name=startup/lazy-recycle-schedule@own state=on served=1
+[rfdiffusion3-opt] LEVER name=load/checkpoint-mmap@lit state=on served=1
+[rfdiffusion3-opt] LEVER name=write/sparse-clash-metrics@own state=on served=4
+[rfdiffusion3-opt] LEVER name=write/element-mass-cache@own state=on served=2076 looked_up=4
+[rfdiffusion3-opt] LEVER name=host/fast-exit@lit state=on served=1
+[rfdiffusion3-opt] EFFECTIVE numDesigns=4 diffusionBatchSize=4 stepScale=1.5 gammaZero=0.6 nonLoopy=True

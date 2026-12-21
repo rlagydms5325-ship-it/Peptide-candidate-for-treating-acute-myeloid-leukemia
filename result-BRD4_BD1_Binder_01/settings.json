@@ -1,0 +1,25 @@
+{
+    "task": "protein-binder-design",
+    "binderLength": "70,100",
+    "numDesigns": 4,
+    "diffusionBatchSize": 4,
+    "nonLoopy": true,
+    "stepScale": 1.5,
+    "gammaZero": 0.6,
+    "runDesignability": false,
+    "inference_optimization": "tamarind",
+    "pdbFile_maxChainResidues": 127,
+    "targetChains": [
+        "A"
+    ],
+    "hotspots": {
+        "A": "81 82 85 88 140"
+    },
+    "submit_method": "api",
+    "useSolubleMpnn": false,
+    "_binderLengthMin": 70,
+    "_binderLengthMax": 100,
+    "_pdbFile_residueCount": 137,
+    "pdbFile": "rlagydms5325@gmail.com/work-inputs-ad51ffe2-4495-4e74-9c61-baf0d804bbf6/pdbFile/0/3UVW.pdb",
+    "type": "rfdiffusion3"
+}

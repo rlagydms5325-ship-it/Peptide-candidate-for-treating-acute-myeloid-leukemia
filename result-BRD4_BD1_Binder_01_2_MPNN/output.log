@@ -1,0 +1,16 @@
+Running job BRD4_BD1_Binder_01_2_MPNN
+Using checkpoint: /home/ubuntu/LigandMPNN/model_params/proteinmpnn_v_48_020.pt
+Designing residues: B1 B2 B3 B4 B5 B6 B7 B8 B9 B10 B11 B12 B13 B14 B15 B16 B17 B18 B19 B20 B21 B22 B23 B24 B25 B26 B27 B28 B29 B30 B31 B32 B33 B34 B35 B36 B37 B38 B39 B40 B41 B42 B43 B44 B45 B46 B47 B48 B49 B50 B51 B52 B53 B54 B55 B56 B57 B58 B59 B60 B61 B62 B63 B64 B65 B66 B67 B68 B69 B70 B71
+No bias_AA parameter provided
+No bias_AA.json file or bias_AA parameter found
+Auto-selected batch_size=100 for 198 total residues
+Running 1 batches with 100 sequences each
+Running batch 1 of 1
+Batch 1: generating 4 sequences
+CMD: /home/ubuntu/miniconda3/envs/ligandmpnn_env/bin/python3 /home/ubuntu/LigandMPNN/run.py --model_type protein_mpnn --checkpoint_path /home/ubuntu/LigandMPNN/model_params/proteinmpnn_v_48_020.pt --pdb_path /home/ubuntu/jobs/11b991fa-6e00-4ef6-945c-9437b38b9800/input/BRD4_BD1_Binder_01_2_MPNN.pdb --out_folder /home/ubuntu/jobs/11b991fa-6e00-4ef6-945c-9437b38b9800/out/1 --batch_size 4 --number_of_batches 1 --redesigned_residues B1 B2 B3 B4 B5 B6 B7 B8 B9 B10 B11 B12 B13 B14 B15 B16 B17 B18 B19 B20 B21 B22 B23 B24 B25 B26 B27 B28 B29 B30 B31 B32 B33 B34 B35 B36 B37 B38 B39 B40 B41 B42 B43 B44 B45 B46 B47 B48 B49 B50 B51 B52 B53 B54 B55 B56 B57 B58 B59 B60 B61 B62 B63 B64 B65 B66 B67 B68 B69 B70 B71 --temperature 0.1 --omit_AA C --save_stats 1
+@> ProDy is configured: verbosity='none'
+Designing protein from this path: /home/ubuntu/jobs/11b991fa-6e00-4ef6-945c-9437b38b9800/input/BRD4_BD1_Binder_01_2_MPNN.pdb
+These residues will be redesigned:  ['B1', 'B2', 'B3', 'B4', 'B5', 'B6', 'B7', 'B8', 'B9', 'B10', 'B11', 'B12', 'B13', 'B14', 'B15', 'B16', 'B17', 'B18', 'B19', 'B20', 'B21', 'B22', 'B23', 'B24', 'B25', 'B26', 'B27', 'B28', 'B29', 'B30', 'B31', 'B32', 'B33', 'B34', 'B35', 'B36', 'B37', 'B38', 'B39', 'B40', 'B41', 'B42', 'B43', 'B44', 'B45', 'B46', 'B47', 'B48', 'B49', 'B50', 'B51', 'B52', 'B53', 'B54', 'B55', 'B56', 'B57', 'B58', 'B59', 'B60', 'B61', 'B62', 'B63', 'B64', 'B65', 'B66', 'B67', 'B68', 'B69', 'B70', 'B71']
+These residues will be fixed:  ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18', 'A19', 'A20', 'A21', 'A22', 'A23', 'A24', 'A25', 'A26', 'A27', 'A28', 'A29', 'A30', 'A31', 'A32', 'A33', 'A34', 'A35', 'A36', 'A37', 'A38', 'A39', 'A40', 'A41', 'A42', 'A43', 'A44', 'A45', 'A46', 'A47', 'A48', 'A49', 'A50', 'A51', 'A52', 'A53', 'A54', 'A55', 'A56', 'A57', 'A58', 'A59', 'A60', 'A61', 'A62', 'A63', 'A64', 'A65', 'A66', 'A67', 'A68', 'A69', 'A70', 'A71', 'A72', 'A73', 'A74', 'A75', 'A76', 'A77', 'A78', 'A79', 'A80', 'A81', 'A82', 'A83', 'A84', 'A85', 'A86', 'A87', 'A88', 'A89', 'A90', 'A91', 'A92', 'A93', 'A94', 'A95', 'A96', 'A97', 'A98', 'A99', 'A100', 'A101', 'A102', 'A103', 'A104', 'A105', 'A106', 'A107', 'A108', 'A109', 'A110', 'A111', 'A112', 'A113', 'A114', 'A115', 'A116', 'A117', 'A118', 'A119', 'A120', 'A121', 'A122', 'A123', 'A124', 'A125', 'A126', 'A127']
+No ligand atoms parsed
+All batches completed. Results saved in /home/ubuntu/out/1, /home/ubuntu/out/2, etc.
