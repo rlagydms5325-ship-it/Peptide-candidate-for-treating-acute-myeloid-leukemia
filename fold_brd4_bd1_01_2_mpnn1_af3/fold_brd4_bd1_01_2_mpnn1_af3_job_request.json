@@ -1,0 +1,25 @@
+[{
+ "name": "BRD4_BD1_01_2_MPNN1_AF3",
+ "modelSeeds": [
+  "687847832"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "proteinChain": {
+    "sequence": "DKKAEGDALLRAAATAYLMGKIETAEANIKEMEAKGLTPSAAAYEALARAAAIAGKEELAAEFAAKAAALK",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]
